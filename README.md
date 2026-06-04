@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Favour Okocha 👋
 
-<!--
-**favourokocha80-arch/favourokocha80-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am an Executive Assistant, Human Resources Professional, and Administrative Support Specialist with over four years of experience supporting executives, coordinating operations, managing documentation, and delivering excellent customer service.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Professional Skills
+
+- Executive Support
+- Calendar Management
+- Email Management
+- Recruitment Coordination
+- Human Resources Administration
+- Customer Service
+- Administrative Operations
+- Microsoft Office Suite
+- Google Workspace
+- Documentation & Records Management
+
+## Current Interests
+
+- Executive Assistance
+- Human Resources
+- Remote Operations
+- Data Analytics
+- AI Tools & Automation
+
+## Education
+
+B.Sc. Statistics
+
+## Contact
+
+📧 favour.okocha80@gmail.com
+
+Thanks for visiting my profile!
